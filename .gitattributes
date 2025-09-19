@@ -1,0 +1,12 @@
+# Auto-detect text files and normalize line endings
+* text=auto
+
+# Force Unix-style (LF) line endings for scripts
+*.sh text eol=lf
+*.java text eol=lf
+
+# Force Windows-style (CRLF) for batch files
+*.cmd text eol=crlf
+*.bat text eol=crlf
+/mvnw text eol=lf
+*.cmd text eol=crlf
